@@ -1,0 +1,11 @@
+name=str(input("What is your name? "))
+age = int(input("How old are you? "))
+place = str(input("Where do you live? "))
+
+print("-------------------------------")
+print("MY PERSONAL INTRODUCTION")
+print("-------------------------------")
+print(f"My name is {name}")
+print(f"I am {age} years old")
+print(f"I live in {place}")
+print("Nice to meet you!")
